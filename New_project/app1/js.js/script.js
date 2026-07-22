@@ -1,0 +1,3 @@
+function getvalue(){
+Document.write
+}

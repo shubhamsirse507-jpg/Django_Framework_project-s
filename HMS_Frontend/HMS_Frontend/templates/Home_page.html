@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Hotel Management System</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <style>
+            body {
+                background-color: white;
+            }
+            .banner {
+                position: relative;
+            }
+
+            .banner-text {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                color: white;
+                text-align: center;
+                text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+            }
+
+            .banner-text h1 {
+                font-size: 42px;
+                margin-bottom: 10px;
+            }
+
+            .banner-text p {
+                font-size: 18px;
+            }
+            .banner-img {
+                width: 100%;
+                height: 622px;
+                object-fit: cover;
+                object-position: center 30%;   /* shifts crop focus up/down — tweak the % */
+                display: block;
+            }
+        </style>
+    </head>
+    <body>
+    <!--navbar start's-->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.4Gx7UsV402tnIe9yUksnNAHaFj%3Fr%3D0%26pid%3DApi&f=1&ipt=692a1712593668634ee7c95307cb9901bd666c268ba6c8f36e12bf0a56b9f3de&ipo=images" alt="Bootstrap" width="30" height="24">
+            <a class="navbar-brand" href="{% url 'Home_page' %}">Photo Gallery Of Maharashtra</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link" href="{% url 'kolhapur' %}">Kolhapur</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="{% url 'nagpur' %}">Nagpur</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="{% url 'pune' %}">Pune</a>
+                </li>
+            </ul>
+            <!-- <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form> -->
+            </div>
+        </div>
+        </nav>
+    <!--Nav bar End's-->
+
+<!-- Banner starts here -->
+<div class="banner">
+    <img src="https://www.sharpholidays.in/blog/wp-content/uploads/2018/06/mumbai-tour.jpg" alt="Hotel Banner" class="banner-img">
+    <div class="banner-text">
+        <h1>Welcome to Photo Gallery</h1>
+        <p>The Most Famous Tourist Spots All Over Maharashtra</p>
+    </div>
+</div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
