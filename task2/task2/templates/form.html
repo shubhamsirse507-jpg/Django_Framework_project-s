@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+        <style>
+        .carousel-row{
+            padding-left:10px;
+        
+        }
+        </style>
+    </head>
+    <body>
+        <form method="POST" >
+        {% csrf_token %}
+        <label>Username</label>
+        <input type="text" placeholder="Enter yr Name" name="fname"/>
+        <button>Submit</button>
+        <script src="" async defer></script>
+        <!--crousel start's-->
+        <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-row">
+    <div class="carousel-item active">
+      <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.AUDXsBEm87TqYVDapiRbFAHaEK%3Fpid%3DApi&f=1&ipt=bfcae0ddb49384c86fcb9c7fcf68ebccdaa7636bcd8c552f2d5e2e40726692a0&ipo=images" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.Wk0UCJwXSQX5g0yUgRqGqAHaEK%3Fpid%3DApi&f=1&ipt=ae984ee0acbf4592cee7ff3cd85a8a417eea318b397feb9c4cc5b68dcae48cc8&ipo=images" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.I5FQ_sn3i5TcAa6hh73hdQHaEK%3Fpid%3DApi&f=1&ipt=b68a272c168669ca7ab35febbbf82fc56f3f86292e7b3688a9ba1dc94564cf08&ipo=images" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </body>
+</html>
